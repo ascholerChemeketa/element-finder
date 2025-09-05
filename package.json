@@ -1,0 +1,16 @@
+{
+  "name": "analyzer",
+  "version": "1.0.0",
+  "main": "analyze-css.js",
+  "scripts": {
+    "base": "node analyze-css.js",
+    "deep": "node analyze-css-playwright.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "playwright": "^1.55.0"
+  }
+}
